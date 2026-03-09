@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "ixskills"
+version = "0.0.1"
+description = "Tools and utilities for creating AI skills"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv",
+]
+
+[tool.setuptools.packages.find]
+include = ["ixskills*"]
